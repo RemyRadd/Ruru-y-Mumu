@@ -1,0 +1,2 @@
+Sube TODOS estos archivos a la raiz de tu repositorio de GitHub (sin carpetas).
+Luego crea a mano el archivo .github/workflows/apk.yml con el texto que te dio Claude.
